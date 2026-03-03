@@ -1,0 +1,7 @@
+First name,Last name,NFC tag,RFID tag,email address
+Alice,Smith,NFC01,RFID01,alice@example.com
+Bob,Jones,NFC02,RFID02,bob@example.com
+Charlie,Brown,NFC03,RFID03,charlie@example.com
+Diana,Prince,NFC04,RFID04,diana@example.com
+Ethan,Hunt,NFC05,RFID05,ethan@example.com
+Fiona,Gallagher,NFC06,RFID06,fiona@example.com
